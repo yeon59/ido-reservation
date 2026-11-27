@@ -1,0 +1,1 @@
+{"id": "./", "name": "이도현참치 예약 관리", "short_name": "이도현참치", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f5f2e9", "theme_color": "#183e34", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
